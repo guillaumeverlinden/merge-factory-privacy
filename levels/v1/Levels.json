@@ -1,6 +1,6 @@
 {
     "source": "Balancing/Merge3D_Balancing.xlsx",
-    "revision": 1795867090,
+    "revision": 1796031193,
     "levels": [
         {
             "level": 1,
@@ -49902,5 +49902,6 @@
             "kind2": "coins",
             "amount2": 1000
         }
-    ]
+    ],
+    "skyLiftHours": 6
 }
