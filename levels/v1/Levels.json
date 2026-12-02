@@ -1,6 +1,6 @@
 {
     "source": "Balancing/Merge3D_Balancing.xlsx",
-    "revision": 1796139328,
+    "revision": 1796230884,
     "levels": [
         {
             "level": 1,
@@ -49853,7 +49853,7 @@
         "finalBotsMin": 4,
         "finalBotsMax": 8,
         "treasure": 2000,
-        "cooldownMinutes": 15,
+        "cooldownMinutes": 20,
         "maxHours": 24
     },
     "economy": {
