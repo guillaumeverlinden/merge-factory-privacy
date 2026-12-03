@@ -1,6 +1,6 @@
 {
     "source": "Balancing/Merge3D_Balancing.xlsx",
-    "revision": 1796307140,
+    "revision": 1796330114,
     "levels": [
         {
             "level": 1,
@@ -49906,5 +49906,69 @@
             "amount2": 1000
         }
     ],
-    "skyLiftHours": 6
+    "skyLiftHours": 6,
+    "unionEvent": {
+        "startDay": 1,
+        "days": 5,
+        "minDrops": 1,
+        "maxDrops": 3,
+        "tiers": [
+            {
+                "items": 500,
+                "kind1": "coins",
+                "kind2": "unlimited",
+                "kind3": "hint",
+                "amount1": 200,
+                "amount2": 15,
+                "amount3": 1
+            },
+            {
+                "items": 1000,
+                "kind1": "coins",
+                "kind2": "unlimited",
+                "kind3": "freeze",
+                "amount1": 400,
+                "amount2": 30,
+                "amount3": 1
+            },
+            {
+                "items": 3000,
+                "kind1": "coins",
+                "kind2": "unlimited",
+                "kind3": "shuffle",
+                "amount1": 1000,
+                "amount2": 60,
+                "amount3": 2
+            }
+        ],
+        "top": [
+            {
+                "items": 0,
+                "kind1": "coins",
+                "kind2": "unlimited",
+                "kind3": "",
+                "amount1": 500,
+                "amount2": 60,
+                "amount3": 0
+            },
+            {
+                "items": 0,
+                "kind1": "coins",
+                "kind2": "unlimited",
+                "kind3": "",
+                "amount1": 300,
+                "amount2": 30,
+                "amount3": 0
+            },
+            {
+                "items": 0,
+                "kind1": "coins",
+                "kind2": "unlimited",
+                "kind3": "",
+                "amount1": 200,
+                "amount2": 15,
+                "amount3": 0
+            }
+        ]
+    }
 }
