@@ -1,6 +1,6 @@
 {
     "source": "Balancing/Merge3D_Balancing.xlsx",
-    "revision": 1796302502,
+    "revision": 1796307140,
     "levels": [
         {
             "level": 1,
@@ -49859,7 +49859,8 @@
     "economy": {
         "startingCoins": 0,
         "unionCreateCost": 500,
-        "unionGiveCoins": 10
+        "unionGiveCoins": 10,
+        "unionUnlockLevel": 8
     },
     "skyLift": [
         {
