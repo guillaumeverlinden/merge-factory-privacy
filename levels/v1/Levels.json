@@ -1,6 +1,6 @@
 {
     "source": "Balancing/Merge3D_Balancing.xlsx",
-    "revision": 1796230884,
+    "revision": 1796302502,
     "levels": [
         {
             "level": 1,
@@ -49857,7 +49857,9 @@
         "maxHours": 24
     },
     "economy": {
-        "startingCoins": 0
+        "startingCoins": 0,
+        "unionCreateCost": 500,
+        "unionGiveCoins": 10
     },
     "skyLift": [
         {
