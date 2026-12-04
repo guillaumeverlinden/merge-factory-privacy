@@ -1,6 +1,6 @@
 {
     "source": "Balancing/Merge3D_Balancing.xlsx",
-    "revision": 1796330114,
+    "revision": 1796371826,
     "levels": [
         {
             "level": 1,
@@ -48815,24 +48815,24 @@
             "rewards": [
                 {
                     "rank": 1,
-                    "coins": 500,
-                    "hints": 3,
-                    "freezes": 3,
-                    "shuffles": 3
+                    "coins": 1000,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 2,
-                    "coins": 300,
-                    "hints": 2,
-                    "freezes": 2,
-                    "shuffles": 2
+                    "coins": 600,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 3,
-                    "coins": 200,
-                    "hints": 1,
-                    "freezes": 1,
-                    "shuffles": 1
+                    "coins": 400,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 }
             ]
         },
@@ -48857,24 +48857,24 @@
             "rewards": [
                 {
                     "rank": 1,
-                    "coins": 500,
-                    "hints": 3,
-                    "freezes": 3,
-                    "shuffles": 3
+                    "coins": 1000,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 2,
-                    "coins": 300,
-                    "hints": 2,
-                    "freezes": 2,
-                    "shuffles": 2
+                    "coins": 600,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 3,
-                    "coins": 200,
-                    "hints": 1,
-                    "freezes": 1,
-                    "shuffles": 1
+                    "coins": 400,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 }
             ]
         },
@@ -48899,24 +48899,24 @@
             "rewards": [
                 {
                     "rank": 1,
-                    "coins": 500,
-                    "hints": 3,
-                    "freezes": 3,
-                    "shuffles": 3
+                    "coins": 1000,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 2,
-                    "coins": 300,
-                    "hints": 2,
-                    "freezes": 2,
-                    "shuffles": 2
+                    "coins": 600,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 3,
-                    "coins": 200,
-                    "hints": 1,
-                    "freezes": 1,
-                    "shuffles": 1
+                    "coins": 400,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 }
             ]
         },
@@ -48941,24 +48941,24 @@
             "rewards": [
                 {
                     "rank": 1,
-                    "coins": 500,
-                    "hints": 3,
-                    "freezes": 3,
-                    "shuffles": 3
+                    "coins": 1000,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 2,
-                    "coins": 300,
-                    "hints": 2,
-                    "freezes": 2,
-                    "shuffles": 2
+                    "coins": 600,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 3,
-                    "coins": 200,
-                    "hints": 1,
-                    "freezes": 1,
-                    "shuffles": 1
+                    "coins": 400,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 }
             ]
         },
@@ -48983,24 +48983,24 @@
             "rewards": [
                 {
                     "rank": 1,
-                    "coins": 500,
-                    "hints": 3,
-                    "freezes": 3,
-                    "shuffles": 3
+                    "coins": 1000,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 2,
-                    "coins": 300,
-                    "hints": 2,
-                    "freezes": 2,
-                    "shuffles": 2
+                    "coins": 600,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 3,
-                    "coins": 200,
-                    "hints": 1,
-                    "freezes": 1,
-                    "shuffles": 1
+                    "coins": 400,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 }
             ]
         },
@@ -49025,24 +49025,24 @@
             "rewards": [
                 {
                     "rank": 1,
-                    "coins": 500,
-                    "hints": 3,
-                    "freezes": 3,
-                    "shuffles": 3
+                    "coins": 1000,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 2,
-                    "coins": 300,
-                    "hints": 2,
-                    "freezes": 2,
-                    "shuffles": 2
+                    "coins": 600,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 3,
-                    "coins": 200,
-                    "hints": 1,
-                    "freezes": 1,
-                    "shuffles": 1
+                    "coins": 400,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 }
             ]
         },
@@ -49067,24 +49067,24 @@
             "rewards": [
                 {
                     "rank": 1,
-                    "coins": 500,
-                    "hints": 3,
-                    "freezes": 3,
-                    "shuffles": 3
+                    "coins": 1000,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 2,
-                    "coins": 300,
-                    "hints": 2,
-                    "freezes": 2,
-                    "shuffles": 2
+                    "coins": 600,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 3,
-                    "coins": 200,
-                    "hints": 1,
-                    "freezes": 1,
-                    "shuffles": 1
+                    "coins": 400,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 }
             ]
         },
@@ -49109,24 +49109,24 @@
             "rewards": [
                 {
                     "rank": 1,
-                    "coins": 500,
-                    "hints": 3,
-                    "freezes": 3,
-                    "shuffles": 3
+                    "coins": 1000,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 2,
-                    "coins": 300,
-                    "hints": 2,
-                    "freezes": 2,
-                    "shuffles": 2
+                    "coins": 600,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 3,
-                    "coins": 200,
-                    "hints": 1,
-                    "freezes": 1,
-                    "shuffles": 1
+                    "coins": 400,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 }
             ]
         },
@@ -49151,24 +49151,24 @@
             "rewards": [
                 {
                     "rank": 1,
-                    "coins": 500,
-                    "hints": 3,
-                    "freezes": 3,
-                    "shuffles": 3
+                    "coins": 1000,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 2,
-                    "coins": 300,
-                    "hints": 2,
-                    "freezes": 2,
-                    "shuffles": 2
+                    "coins": 600,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 3,
-                    "coins": 200,
-                    "hints": 1,
-                    "freezes": 1,
-                    "shuffles": 1
+                    "coins": 400,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 }
             ]
         },
@@ -49193,24 +49193,24 @@
             "rewards": [
                 {
                     "rank": 1,
-                    "coins": 500,
-                    "hints": 3,
-                    "freezes": 3,
-                    "shuffles": 3
+                    "coins": 1000,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 2,
-                    "coins": 300,
-                    "hints": 2,
-                    "freezes": 2,
-                    "shuffles": 2
+                    "coins": 600,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 3,
-                    "coins": 200,
-                    "hints": 1,
-                    "freezes": 1,
-                    "shuffles": 1
+                    "coins": 400,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 }
             ]
         },
@@ -49235,24 +49235,24 @@
             "rewards": [
                 {
                     "rank": 1,
-                    "coins": 500,
-                    "hints": 3,
-                    "freezes": 3,
-                    "shuffles": 3
+                    "coins": 1000,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 2,
-                    "coins": 300,
-                    "hints": 2,
-                    "freezes": 2,
-                    "shuffles": 2
+                    "coins": 600,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 3,
-                    "coins": 200,
-                    "hints": 1,
-                    "freezes": 1,
-                    "shuffles": 1
+                    "coins": 400,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 }
             ]
         },
@@ -49277,24 +49277,24 @@
             "rewards": [
                 {
                     "rank": 1,
-                    "coins": 500,
-                    "hints": 3,
-                    "freezes": 3,
-                    "shuffles": 3
+                    "coins": 1000,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 2,
-                    "coins": 300,
-                    "hints": 2,
-                    "freezes": 2,
-                    "shuffles": 2
+                    "coins": 600,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 3,
-                    "coins": 200,
-                    "hints": 1,
-                    "freezes": 1,
-                    "shuffles": 1
+                    "coins": 400,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 }
             ]
         },
@@ -49319,24 +49319,24 @@
             "rewards": [
                 {
                     "rank": 1,
-                    "coins": 500,
-                    "hints": 3,
-                    "freezes": 3,
-                    "shuffles": 3
+                    "coins": 1000,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 2,
-                    "coins": 300,
-                    "hints": 2,
-                    "freezes": 2,
-                    "shuffles": 2
+                    "coins": 600,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 3,
-                    "coins": 200,
-                    "hints": 1,
-                    "freezes": 1,
-                    "shuffles": 1
+                    "coins": 400,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 }
             ]
         },
@@ -49361,24 +49361,24 @@
             "rewards": [
                 {
                     "rank": 1,
-                    "coins": 500,
-                    "hints": 3,
-                    "freezes": 3,
-                    "shuffles": 3
+                    "coins": 1000,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 2,
-                    "coins": 300,
-                    "hints": 2,
-                    "freezes": 2,
-                    "shuffles": 2
+                    "coins": 600,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 3,
-                    "coins": 200,
-                    "hints": 1,
-                    "freezes": 1,
-                    "shuffles": 1
+                    "coins": 400,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 }
             ]
         },
@@ -49403,24 +49403,24 @@
             "rewards": [
                 {
                     "rank": 1,
-                    "coins": 500,
-                    "hints": 3,
-                    "freezes": 3,
-                    "shuffles": 3
+                    "coins": 1000,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 2,
-                    "coins": 300,
-                    "hints": 2,
-                    "freezes": 2,
-                    "shuffles": 2
+                    "coins": 600,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 3,
-                    "coins": 200,
-                    "hints": 1,
-                    "freezes": 1,
-                    "shuffles": 1
+                    "coins": 400,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 }
             ]
         },
@@ -49445,24 +49445,24 @@
             "rewards": [
                 {
                     "rank": 1,
-                    "coins": 500,
-                    "hints": 3,
-                    "freezes": 3,
-                    "shuffles": 3
+                    "coins": 1000,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 2,
-                    "coins": 300,
-                    "hints": 2,
-                    "freezes": 2,
-                    "shuffles": 2
+                    "coins": 600,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 3,
-                    "coins": 200,
-                    "hints": 1,
-                    "freezes": 1,
-                    "shuffles": 1
+                    "coins": 400,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 }
             ]
         },
@@ -49487,24 +49487,24 @@
             "rewards": [
                 {
                     "rank": 1,
-                    "coins": 500,
-                    "hints": 3,
-                    "freezes": 3,
-                    "shuffles": 3
+                    "coins": 1000,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 2,
-                    "coins": 300,
-                    "hints": 2,
-                    "freezes": 2,
-                    "shuffles": 2
+                    "coins": 600,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 3,
-                    "coins": 200,
-                    "hints": 1,
-                    "freezes": 1,
-                    "shuffles": 1
+                    "coins": 400,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 }
             ]
         },
@@ -49529,24 +49529,24 @@
             "rewards": [
                 {
                     "rank": 1,
-                    "coins": 500,
-                    "hints": 3,
-                    "freezes": 3,
-                    "shuffles": 3
+                    "coins": 1000,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 2,
-                    "coins": 300,
-                    "hints": 2,
-                    "freezes": 2,
-                    "shuffles": 2
+                    "coins": 600,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 3,
-                    "coins": 200,
-                    "hints": 1,
-                    "freezes": 1,
-                    "shuffles": 1
+                    "coins": 400,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 }
             ]
         },
@@ -49571,24 +49571,24 @@
             "rewards": [
                 {
                     "rank": 1,
-                    "coins": 500,
-                    "hints": 3,
-                    "freezes": 3,
-                    "shuffles": 3
+                    "coins": 1000,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 2,
-                    "coins": 300,
-                    "hints": 2,
-                    "freezes": 2,
-                    "shuffles": 2
+                    "coins": 600,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 3,
-                    "coins": 200,
-                    "hints": 1,
-                    "freezes": 1,
-                    "shuffles": 1
+                    "coins": 400,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 }
             ]
         },
@@ -49613,24 +49613,24 @@
             "rewards": [
                 {
                     "rank": 1,
-                    "coins": 500,
-                    "hints": 3,
-                    "freezes": 3,
-                    "shuffles": 3
+                    "coins": 1000,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 2,
-                    "coins": 300,
-                    "hints": 2,
-                    "freezes": 2,
-                    "shuffles": 2
+                    "coins": 600,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 3,
-                    "coins": 200,
-                    "hints": 1,
-                    "freezes": 1,
-                    "shuffles": 1
+                    "coins": 400,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 }
             ]
         },
@@ -49655,24 +49655,24 @@
             "rewards": [
                 {
                     "rank": 1,
-                    "coins": 500,
-                    "hints": 3,
-                    "freezes": 3,
-                    "shuffles": 3
+                    "coins": 1000,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 2,
-                    "coins": 300,
-                    "hints": 2,
-                    "freezes": 2,
-                    "shuffles": 2
+                    "coins": 600,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 3,
-                    "coins": 200,
-                    "hints": 1,
-                    "freezes": 1,
-                    "shuffles": 1
+                    "coins": 400,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 }
             ]
         },
@@ -49697,24 +49697,24 @@
             "rewards": [
                 {
                     "rank": 1,
-                    "coins": 500,
-                    "hints": 3,
-                    "freezes": 3,
-                    "shuffles": 3
+                    "coins": 1000,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 2,
-                    "coins": 300,
-                    "hints": 2,
-                    "freezes": 2,
-                    "shuffles": 2
+                    "coins": 600,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 3,
-                    "coins": 200,
-                    "hints": 1,
-                    "freezes": 1,
-                    "shuffles": 1
+                    "coins": 400,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 }
             ]
         },
@@ -49739,24 +49739,24 @@
             "rewards": [
                 {
                     "rank": 1,
-                    "coins": 500,
-                    "hints": 3,
-                    "freezes": 3,
-                    "shuffles": 3
+                    "coins": 1000,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 2,
-                    "coins": 300,
-                    "hints": 2,
-                    "freezes": 2,
-                    "shuffles": 2
+                    "coins": 600,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 3,
-                    "coins": 200,
-                    "hints": 1,
-                    "freezes": 1,
-                    "shuffles": 1
+                    "coins": 400,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 }
             ]
         },
@@ -49781,24 +49781,24 @@
             "rewards": [
                 {
                     "rank": 1,
-                    "coins": 500,
-                    "hints": 3,
-                    "freezes": 3,
-                    "shuffles": 3
+                    "coins": 1000,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 2,
-                    "coins": 300,
-                    "hints": 2,
-                    "freezes": 2,
-                    "shuffles": 2
+                    "coins": 600,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 3,
-                    "coins": 200,
-                    "hints": 1,
-                    "freezes": 1,
-                    "shuffles": 1
+                    "coins": 400,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 }
             ]
         },
@@ -49823,24 +49823,24 @@
             "rewards": [
                 {
                     "rank": 1,
-                    "coins": 500,
-                    "hints": 3,
-                    "freezes": 3,
-                    "shuffles": 3
+                    "coins": 1000,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 2,
-                    "coins": 300,
-                    "hints": 2,
-                    "freezes": 2,
-                    "shuffles": 2
+                    "coins": 600,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 },
                 {
                     "rank": 3,
-                    "coins": 200,
-                    "hints": 1,
-                    "freezes": 1,
-                    "shuffles": 1
+                    "coins": 400,
+                    "hints": 0,
+                    "freezes": 0,
+                    "shuffles": 0
                 }
             ]
         }
