@@ -1,6 +1,6 @@
 {
     "source": "Balancing/Merge3D_Balancing.xlsx",
-    "revision": 1796376629,
+    "revision": 1796376727,
     "levels": [
         {
             "level": 1,
@@ -53,7 +53,7 @@
         {
             "level": 2,
             "difficulty": "Difficile",
-            "seconds": 70.0,
+            "seconds": 100.0,
             "items": 24,
             "merge": 2,
             "events": 1,
