@@ -1,6 +1,6 @@
 {
     "source": "Balancing/Merge3D_Balancing.xlsx",
-    "revision": 1796371826,
+    "revision": 1796376629,
     "levels": [
         {
             "level": 1,
@@ -52,6 +52,54 @@
         },
         {
             "level": 2,
+            "difficulty": "Difficile",
+            "seconds": 70.0,
+            "items": 24,
+            "merge": 2,
+            "events": 1,
+            "bombSeconds": 0.0,
+            "bombFirst": 20.0,
+            "bombInterval": 20.0,
+            "bombMaxMerges": 3,
+            "videoCubes": 0,
+            "videoSeconds": 4.0,
+            "frozenItems": 0,
+            "frozenMergesMin": 3,
+            "frozenMergesMax": 6,
+            "frozenMergePercent": 0.0,
+            "stoneInterval": 0.0,
+            "stoneMax": 50,
+            "lockInterval": 0.0,
+            "freezeCubePercent": 0.0,
+            "bombSeconds1": 8.0,
+            "bombSeconds2": 10.0,
+            "bombSeconds3": 15.0,
+            "hintCubePercent": 0.0,
+            "families": [
+                {
+                    "family": 8,
+                    "min": 3,
+                    "max": 5
+                },
+                {
+                    "family": 9,
+                    "min": 3,
+                    "max": 5
+                },
+                {
+                    "family": 10,
+                    "min": 2,
+                    "max": 5
+                },
+                {
+                    "family": 11,
+                    "min": 3,
+                    "max": 5
+                }
+            ]
+        },
+        {
+            "level": 3,
             "difficulty": "Facile",
             "seconds": 750.0,
             "items": 88,
@@ -115,54 +163,6 @@
                     "family": 7,
                     "min": 1,
                     "max": 4
-                }
-            ]
-        },
-        {
-            "level": 3,
-            "difficulty": "Difficile",
-            "seconds": 70.0,
-            "items": 24,
-            "merge": 2,
-            "events": 1,
-            "bombSeconds": 0.0,
-            "bombFirst": 20.0,
-            "bombInterval": 20.0,
-            "bombMaxMerges": 3,
-            "videoCubes": 0,
-            "videoSeconds": 4.0,
-            "frozenItems": 0,
-            "frozenMergesMin": 3,
-            "frozenMergesMax": 6,
-            "frozenMergePercent": 0.0,
-            "stoneInterval": 0.0,
-            "stoneMax": 50,
-            "lockInterval": 0.0,
-            "freezeCubePercent": 0.0,
-            "bombSeconds1": 8.0,
-            "bombSeconds2": 10.0,
-            "bombSeconds3": 15.0,
-            "hintCubePercent": 0.0,
-            "families": [
-                {
-                    "family": 8,
-                    "min": 3,
-                    "max": 5
-                },
-                {
-                    "family": 9,
-                    "min": 3,
-                    "max": 5
-                },
-                {
-                    "family": 10,
-                    "min": 2,
-                    "max": 5
-                },
-                {
-                    "family": 11,
-                    "min": 3,
-                    "max": 5
                 }
             ]
         },
